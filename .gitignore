@@ -1,0 +1,7 @@
+/.local/
+/out/
+/.gradle/
+**/build/
+__pycache__/
+*.py[cod]
+local.properties
